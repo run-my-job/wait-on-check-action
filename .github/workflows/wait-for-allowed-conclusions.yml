@@ -1,18 +1,16 @@
 name: Wait using allowed_conclusions
-on:
-  workflow_dispatch:
-  push:
+on: push
 
 jobs:
   skipped_job:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     if: false
     steps:
       - name: Should not be executed
         run: echo 'should not be executed'
 
   wait-for-skipped-job:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@v2
 

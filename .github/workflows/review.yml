@@ -4,7 +4,7 @@ on: [push, pull_request]
 
 jobs:
   review:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - name: Checkout the source code
         uses: actions/checkout@v4

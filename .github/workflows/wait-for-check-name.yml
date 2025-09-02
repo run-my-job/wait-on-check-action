@@ -1,11 +1,9 @@
 name: Wait for check name
-on:
-  push:
-  workflow_dispatch:
+on: push
 
 jobs:
   wait-for-check-name:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@v2
       - name: Wait on tests

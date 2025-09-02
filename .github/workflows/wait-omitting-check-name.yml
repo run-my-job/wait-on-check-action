@@ -1,11 +1,9 @@
 name: Wait omitting check-name
-on:
-  workflow_dispatch:
-  push:
+on: push
 
 jobs:
   wait-omitting-check-name:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@v2
 
